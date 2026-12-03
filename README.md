@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/0c905e1d-4eba-48fc-bcab-8a99ab6702db" />
+<img width="500" height="647" alt="image" src="https://github.com/user-attachments/assets/0aa7f34e-2a13-419f-b945-4e61f2f84f78" />
+
 
 
 LIKELY WILL NOT APPROACH FIRST (UNLESS A GREEN NAME)!!! although You can Always Sit next to Me 💗💗💗
